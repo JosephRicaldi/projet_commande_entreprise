@@ -1,0 +1,38 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ejecutables y binarios
+*.exe
+
+# Versiones antiguas (V1 a V8, mayúsculas y minúsculas)
+*_[vV][1-8].*
+*_[vV][1-8]_*.*
+V8_plat/
+V8_simple/
+v8/
+*.zip
+
+# Resultados de ejecución (capturas pesadas)
+runs/
+
+# Navegador y temporales
+profil_navigateur*/
+*.log
+
+# Sistema / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Resultados de versiones antiguas
+telechargements*/
+
+# Archivos temporales / de prueba
+tempCodeRunnerFile.py
+q01_courte_meta.json

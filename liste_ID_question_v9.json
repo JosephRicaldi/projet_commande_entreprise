@@ -1,0 +1,30 @@
+{
+  "plateforme": "ChatGPT",
+  "url": "https://chatgpt.com/",
+  "questions": [
+    {
+      "id": "question_01",
+      "formats_attendus": ["courte"],
+      "objectif": "Réponse très courte, sans tableau, sans liens ni citations : cas minimal de l'extracteur.",
+      "question": "Quelle est la capitale de l'Australie ? Réponds en une seule phrase."
+    },
+    {
+      "id": "question_02",
+      "formats_attendus": ["longue", "liste"],
+      "objectif": "Réponse longue avec titres (h2/h3), paragraphes et listes imbriquées, sans recherche web.",
+      "question": "Explique en détail comment fonctionne un moteur de recherche web, de l'exploration des pages jusqu'au classement des résultats. Organise ta réponse avec des titres et des listes à puces."
+    },
+    {
+      "id": "question_03",
+      "formats_attendus": ["tableau", "produits"],
+      "objectif": "Tableau comparatif de produits/marques (4 lignes × 5 colonnes environ).",
+      "question": "Compare Spotify, Deezer, Apple Music et YouTube Music dans un tableau : prix mensuel en France, taille du catalogue, qualité audio maximale et offre gratuite."
+    },
+    {
+      "id": "question_04",
+      "formats_attendus": ["produits", "citations", "images", "liens"],
+      "objectif": "Intention d'achat : déclenche en général la recherche web et le carrousel de produits (images, prix, marchands).",
+      "question": "Quels sont les meilleurs aspirateurs robots à moins de 400 euros disponibles en France en ce moment ? Donne 5 modèles avec leur prix et où les acheter."
+    }
+  ]
+}

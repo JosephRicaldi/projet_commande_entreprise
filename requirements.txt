@@ -1,3 +1,8 @@
-streamlit==1.66.0
-pandas==3.0.6
+# Bibliothèques utilisées directement par le collecteur V9
 playwright==1.64.0
+beautifulsoup4==4.15.0
+# Dépendances installées automatiquement (versions figées pour reproduire l'environnement)
+greenlet==3.5.6
+pyee==14.0.0
+soupsieve==4.1.4
+typing_extensions==4.16.0
